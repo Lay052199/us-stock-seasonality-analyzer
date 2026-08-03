@@ -52,7 +52,7 @@ Then open the local Gradio URL shown in the terminal.
 The app reads stock price data from a FastAPI backend. By default, it uses:
 
 ```text
-http://127.0.0.1:8000
+http://192.168.0.17:8000
 ```
 
 You can override it with the `API_BASE_URL` environment variable:

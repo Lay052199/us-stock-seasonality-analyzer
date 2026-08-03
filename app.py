@@ -29,7 +29,7 @@ except ImportError:  # pragma: no cover - app still works with approximate weekd
 
 CURRENT_YEAR = date.today().year
 YEARS = list(range(CURRENT_YEAR - 9, CURRENT_YEAR + 1))
-API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000").rstrip("/")
+API_BASE_URL = os.getenv("API_BASE_URL", "http://192.168.0.17:8000").rstrip("/")
 DEFAULT_EVENT = "January Effect"
 CACHE_FILE = os.path.join(os.path.dirname(__file__), ".seasonality_change_cache.json")
 
